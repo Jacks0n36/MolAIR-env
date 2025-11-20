@@ -12,4 +12,4 @@ RUN conda env create -f requirements.yml && \
 
 ENV PATH=/opt/conda/bin:$PATH
 
-ENTRYPOINT ["conda", "run", "--no-capture-output", "-n", "MolAIR"]
+ENTRYPOINT ["conda", "run", "--no-capture-output", "-n", "molair"]
